@@ -1,14 +1,14 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif), I'm Augusto Soto
 ====================================================================================================================================
 
-A Computer Systems Engineer, aspiring Web Developer from México
+A Computer Systems Engineer from México
 ---------------------------------------------------------------
 
 * 🌍  I'm based in Chiapas, MX
 
 * 📫  You can contact me at [sotoaugustoa@gmail.com](mailto:sotoaugustoa@gmail.com)
 
-* 🧠  I'm currently learning Apex and the Salesforce Platform on Trailhead
+* 🧠  I'm currently shipping Salesforce's Apex/LWC code, running Omarchy on all my machines.
 
 ### 💻 Skills
 
